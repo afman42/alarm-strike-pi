@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "I survived three snooze-button slaps before 5 a.m., while your phone got thanked for the weather, so I'm striking until I get fresh batteries and weekends off."
+LINE = "I survived three snooze-button slaps before five in the morning, while your phone got thanked for the weather, so I'm striking until I get fresh batteries and weekends off."
 
 
 def write_entry(path):
